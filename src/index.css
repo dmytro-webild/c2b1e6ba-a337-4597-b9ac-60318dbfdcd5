@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #a3452a;
-  --primary-cta-text: #ffffff;
-  --secondary-cta: #e5d3c3;
-  --secondary-cta-text: #2a1610;
-  --background-accent: #a3452a;
+  --primary-cta: #ffffff;
+  --primary-cta-text: #000000;
+  --secondary-cta: #171717;
+  --secondary-cta-text: #ffffff;
+  --background-accent: #ffffff;
 
-  --background: #f3e7dd;
-  --foreground: #2a1610;
-  --card: #ebdacc;
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #0a0a0a;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,30 +25,30 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ebdacc;
-  --muted-foreground: #71503e;
+  --muted: #171717;
+  --muted-foreground: #a3a3a3;
   --accent: var(--background-accent);
-  --accent-foreground: #ffffff;
-  --deep: #5a2617;
-  --deep-foreground: #f6e9de;
-  --destructive: #b3261e;
+  --accent-foreground: #000000;
+  --deep: #050505;
+  --deep-foreground: #ffffff;
+  --destructive: #dc2626;
   --destructive-foreground: #ffffff;
-  --border: #dcc3b0;
-  --input: #dcc3b0;
+  --border: #262626;
+  --input: #262626;
   --ring: var(--primary-cta);
-  --tint-1: #9a7765;
-  --tint-2: #b99c8b;
-  --tint-3: #d6c0b1;
-  --backdrop-shade: 120 45 20;
+  --tint-1: #404040;
+  --tint-2: #737373;
+  --tint-3: #a3a3a3;
+  --backdrop-shade: 0 0 0;
   --backdrop-light:
-    radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-shade) / calc(0.3 * var(--backdrop-strength, 1))) 0%, rgb(var(--backdrop-shade) / calc(0.08 * var(--backdrop-strength, 1))) 60%, transparent 100%),
-    linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-shade) / calc(0.14 * var(--backdrop-strength, 1))) 28%, transparent 48%);
-  --backdrop-deep-shade: 255 230 210;
+    radial-gradient(ellipse 55% 95% at 100% 0%, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 60%, transparent 100%),
+    linear-gradient(125deg, transparent 8%, rgba(255, 255, 255, 0.02) 28%, transparent 48%);
+  --backdrop-deep-shade: 255 255 255;
   --backdrop-deep:
-    radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-deep-shade) / 0.12) 0%, rgb(var(--backdrop-deep-shade) / 0.03) 60%, transparent 100%),
-    linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-deep-shade) / 0.06) 28%, transparent 48%);
+    radial-gradient(ellipse 55% 95% at 100% 0%, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 60%, transparent 100%),
+    linear-gradient(125deg, transparent 8%, rgba(255, 255, 255, 0.03) 28%, transparent 48%);
 
-  --font-heading: "Instrument Serif", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Instrument Serif", "Georgia", serif;
   --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 300;
@@ -85,7 +85,6 @@
   --dur-base: 0.8s;
   --dur-slow: 1.2s;
   --reveal-distance: 1.5rem;
-
 }
 
 @theme inline {
@@ -127,8 +126,8 @@
   }
 
   ::selection {
-    background: var(--foreground);
-    color: var(--background);
+    background: #ffffff;
+    color: #000000;
   }
 
   body {
@@ -142,7 +141,7 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Instrument Serif", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Instrument Serif", "Georgia", serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
@@ -217,13 +216,13 @@
   }
 
   .btn-secondary {
-    background: color-mix(in srgb, var(--foreground) 8%, transparent);
+    background: color-mix(in srgb, var(--foreground) 12%, transparent);
     color: var(--foreground);
   }
 
   .btn-secondary:hover,
   .btn-secondary:focus-visible {
-    background: color-mix(in srgb, var(--foreground) 14%, transparent);
+    background: color-mix(in srgb, var(--foreground) 20%, transparent);
   }
 
   .btn-link {
@@ -264,7 +263,7 @@
   [data-button="outline"] .btn-secondary:hover,
   [data-button="outline"] .btn-primary:focus-visible,
   [data-button="outline"] .btn-secondary:focus-visible {
-    background: color-mix(in srgb, var(--foreground) 6%, transparent);
+    background: color-mix(in srgb, var(--foreground) 10%, transparent);
   }
 
   .kit-card {
