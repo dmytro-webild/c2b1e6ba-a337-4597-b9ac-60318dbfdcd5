@@ -10,7 +10,7 @@ export default function Layout() {
           brand="Montaurel"
           button={{
             text: "Explore Collection",
-            href: "#parts"
+            href: "#collection"
           }}
         />
       </header>
@@ -26,6 +26,10 @@ export default function Layout() {
             {
               title: "Collection",
               links: [
+                {
+                  text: "Explore Collection",
+                  href: "#collection"
+                },
                 {
                   text: "Moissanite Essentials",
                   href: "#parts"
