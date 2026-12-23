@@ -5,75 +5,82 @@ import MetricsMechanicalHeart from "@/components/sections/metrics/MetricsMechani
 import TestimonialAxisCounter from "@/components/sections/testimonial/TestimonialAxisCounter";
 import FaqTrackedRows from "@/components/sections/faq/FaqTrackedRows";
 import ContactAnchorDetails from "@/components/sections/contact/ContactAnchorDetails";
+import SkewMarqueeCta from "@/components/sections/cta/SkewMarqueeCta";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
 import ModelStage from "@/components/kit/ModelStage";
+import ParticleYardStage from "@/components/kit/ParticleYardStage";
+import { PARTICLE_SETS } from "@/components/kit/particleShapes";
 import LoaderRingProgress from "@/components/loaders/LoaderRingProgress";
 
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop
-
-      />
+      <ScrollToneBackdrop />
 
       <ModelStage
         src="https://storage.googleapis.com/webild/default/models/ring-diamond/model.84fab1a6de5f.glb"
         scale={1.44}
       />
 
-      <LoaderRingProgress
+      <ParticleYardStage set={PARTICLE_SETS.abstract} />
 
-      />
+      <LoaderRingProgress />
 
-      <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
+      <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero" data-particle="hero">
         <HeroWordmarkDial
-          title="MT 925"
-          modelPose={{}}
-          colorLabel="Metal"
+          title="MONTAUREL"
+          modelPose={{ ry: 20, rx: -10, radius: 7, scale: 1.1 }}
+          colorLabel="Craft"
           items={[
             {
-              name: "925 Sterling"
+              name: "Solid 925 Sterling"
+            },
+            {
+              name: "VVS1 Moissanite"
+            },
+            {
+              name: "GRA Certified"
             }
           ]}
-          modelLabel="Series"
-          model="M-925"
+          modelLabel="Collection"
+          model="MT-925"
           introDelay={2.6}
-          media="image"
-          productImageAlt="Moissanite tennis bracelet in 925 sterling silver with box clasp, on white"
-          productImageSrc="https://storage.googleapis.com/webild/users/user_3NsHTFLubLCHGw6q559DBIwyjgc/site/73e6682b-91ad-4d98-8ccd-2364f64ae493.webp"
+          media="model"
+          productImageAlt="Moissanite diamond ring in 925 sterling silver"
         />
       </div>
 
-      <div id="editions" data-webild-section="AboutBigTypeStack" data-webild-section-id="AboutBigTypeStack-1" data-section="editions">
+      <div id="editions" data-webild-section="AboutBigTypeStack" data-webild-section-id="AboutBigTypeStack-1" data-section="editions" data-particle="overview">
         <AboutBigTypeStack
           title="PURE 925"
           lines={[
-            "pure",
             "brilliant",
+            "solitaire",
             "sterling",
-            "fire"
+            "jewels"
           ]}
           items={[
             {
-              title: "Honest Craft",
-              description: "Every piece is described exactly as it is, with no borrowed names and no inflated claims."
+              title: "Unmatched Refractive Fire",
+              description: "Engineered with a higher refractive index than traditional diamonds, delivering extraordinary brilliance and fire set in solid 925 sterling silver."
             },
             {
-              title: "Curated Line",
-              description: "We keep the collection short on purpose, so each piece can be chosen with care, priced fairly, and backed by free shipping and a 30-day refund."
+              title: "Honest & Fair Pricing",
+              description: "Direct-to-client pricing with no middleman inflation, backed by GRA laboratory certification, free global shipping, and 30-day refunds."
             }
           ]}
           model={{
-            rx: -27,
-            ry: 396
+            rx: -25,
+            ry: 210,
+            scale: 0.95,
+            explode: 0.15
           }}
-          media="image"
-          productImageSrc="https://storage.googleapis.com/webild/users/user_3NsHTFLubLCHGw6q559DBIwyjgc/site/dfc28e17-3ec4-409b-adf5-78509aa2e9a3.webp"
-          productImageAlt="Moissanite solitaire necklace, round stone in a four-prong setting on a 925 sterling silver chain"
+          media="model"
+          productImageAlt="Moissanite solitaire necklace in 925 sterling silver"
         />
       </div>
 
-      <div id="parts" data-webild-section="ProductPartsLedger" data-webild-section-id="ProductPartsLedger-1" data-section="parts">
+      <div id="parts" data-webild-section="ProductPartsLedger" data-webild-section-id="ProductPartsLedger-1" data-section="parts" data-particle="scan">
         <ProductPartsLedger
           label="Specs"
           title="Details"
@@ -81,63 +88,72 @@ export default function HomePage() {
             {
               title: "Base Metal",
               type: "Material",
-              value: "925 Silver"
+              value: "Solid 925 Silver"
             },
             {
-              title: "Stone Type",
-              type: "Gemstone",
-              value: "Moissanite"
+              title: "Gemstone",
+              type: "Stone Type",
+              value: "Lab Moissanite"
             },
             {
-              title: "Stone Cut",
-              type: "Finish",
-              value: "Brilliant"
+              title: "Stone Color & Clarity",
+              type: "Grade",
+              value: "D Color / VVS1"
             },
             {
-              title: "Hardness",
-              type: "Rating",
-              value: "9.25 Mohs"
+              title: "Refractive Index",
+              type: "Fire Rating",
+              value: "2.65 - 2.69"
             },
             {
-              title: "Cert Report",
+              title: "Mohs Hardness",
+              type: "Durability",
+              value: "9.25 Rating"
+            },
+            {
+              title: "Lab Report",
               type: "Quality",
-              value: "GRA Specs"
+              value: "GRA Specs Certified"
             },
             {
               title: "Stud Earrings",
-              type: "Pricing",
-              value: "From $99"
+              type: "Collection",
+              value: "Solitaire Setting"
             },
             {
-              title: "Fine Chain",
-              type: "Pricing",
-              value: "From $119"
+              title: "Solitaire Necklace",
+              type: "Collection",
+              value: "Pendant Style"
             },
             {
               title: "Tennis Bracelet",
-              type: "Pricing",
-              value: "From $189"
+              type: "Collection",
+              value: "Line Setting"
             }
           ]}
           model={{
             rx: -15,
             ry: 380,
-            scale: 0.75
+            scale: 0.85,
+            explode: 0.35
           }}
-          media="image"
-          productImageSrc="https://storage.googleapis.com/webild/users/user_3NsHTFLubLCHGw6q559DBIwyjgc/site/3bc12a6e-110f-41b6-87be-fb9d0ef5914f.webp"
-          productImageAlt="Pair of round moissanite stud earrings in 925 sterling silver, four-prong setting"
+          media="model"
+          productImageAlt="Moissanite stud earrings in 925 sterling silver"
         />
       </div>
 
-      <div id="metrics" data-webild-section="MetricsMechanicalHeart" data-webild-section-id="MetricsMechanicalHeart-1" data-section="metrics" data-scene>
+      <div id="marquee" data-webild-section="SkewMarqueeCta" data-webild-section-id="SkewMarqueeCta-1" data-section="marquee" data-particle="ambient">
+        <SkewMarqueeCta text="MONTAUREL • 925 STERLING SILVER • MOISSANITE BRILLIANCE" />
+      </div>
+
+      <div id="metrics" data-webild-section="MetricsMechanicalHeart" data-webild-section-id="MetricsMechanicalHeart-1" data-section="metrics" data-scene data-particle="ambient">
         <MetricsMechanicalHeart
           titleMuted="Why"
           title="Montaurel"
           items={[
             {
               label: "925 Silver Base",
-              value: "Solid 925 sterling silver setting featuring D color stones with VVS1 clarity."
+              value: "Hypoallergenic, tarnish-resistant sterling silver setting holding D-color VVS1 clarity gemstones."
             },
             {
               label: "GRA Certified",
@@ -150,123 +166,110 @@ export default function HomePage() {
           tone="dark"
           model={[
             {
-              ry: 342,
-              rx: -36,
+              ry: 45,
+              rx: -20,
               radius: 6,
-              scale: 0.65,
+              scale: 0.8,
               explode: 0,
-              sm: {
-                y: -0.4
-              }
+              sm: { y: -0.4 }
             },
             {
-              ry: 360,
-              rx: -54,
+              ry: 180,
+              rx: -35,
               radius: 6,
-              scale: 0.65,
+              scale: 0.8,
               explode: 0,
-              sm: {
-                y: -0.4
-              }
+              sm: { y: -0.4 }
             }
           ]}
-          media="image"
-          productImageSrc="https://storage.googleapis.com/webild/users/user_3NsHTFLubLCHGw6q559DBIwyjgc/site/b9538047-aac1-4c83-a8dd-c1fb8bb0dce7.webp"
-          productImageAlt="Pair of round moissanite stud earrings with gold-tone four-prong setting"
+          media="model"
+          productImageAlt="Moissanite jewelry pieces in 925 sterling silver"
         />
       </div>
 
-      <div id="testimonials" data-webild-section="TestimonialAxisCounter" data-webild-section-id="TestimonialAxisCounter-1" data-section="testimonials">
+      <div id="testimonials" data-webild-section="TestimonialAxisCounter" data-webild-section-id="TestimonialAxisCounter-1" data-section="testimonials" data-particle="close">
         <TestimonialAxisCounter
           items={[
             {
-              quote: "The fire and brilliance are unmatched for the price.",
-              name: "Sarah J.",
-              role: "Collector"
+              quote: "The brilliance and fire of the moissanite tennis bracelet is breathtaking. Superior to diamonds at a fraction of the cost.",
+              name: "Sophia V.",
+              role: "Verified Collector"
             },
             {
-              quote: "A single row of D color stones that catches light beautifully.",
+              quote: "Crafted to perfection. The solid 925 sterling setting feels heavy, luxury-grade, and timeless.",
               name: "Michael R.",
-              role: "Gift buyer"
+              role: "Jewelry Enthusiast"
             },
             {
-              quote: "Simple enough to wear every day, bright enough to notice from across the room.",
-              name: "Emily K.",
-              role: "Daily wearer"
+              quote: "The solitaire necklace catches light from every angle. I receive compliments every single day.",
+              name: "Elena M.",
+              role: "Daily Wearer"
             },
             {
-              quote: "No inflated claims, just pure quality.",
+              quote: "Fast global shipping, official GRA certificates included, and unmatched brilliance.",
               name: "David L.",
-              role: "Engaged customer"
-            },
-            {
-              quote: "Each stone is cut for brilliance, catches light like a diamond.",
-              name: "Chloe M.",
-              role: "Jewelry enthusiast"
+              role: "Verified Customer"
             }
           ]}
           model={{
-            ry: 380,
+            ry: 270,
             rx: -15,
             radius: 7,
-            scale: 0.75,
-            sm: {
-              radius: 9
-            }
+            scale: 0.85
           }}
-          media="image"
+          media="model"
         />
       </div>
 
-      <div id="faq" data-webild-section="FaqTrackedRows" data-webild-section-id="FaqTrackedRows-1" data-section="faq">
+      <div id="faq" data-webild-section="FaqTrackedRows" data-webild-section-id="FaqTrackedRows-1" data-section="faq" data-particle="ambient">
         <FaqTrackedRows
           title="Questions"
           items={[
             {
-              question: "What metal do you use?",
-              answer: "We work exclusively with solid 925 sterling silver."
+              question: "What metals do you use in your jewelry?",
+              answer: "We work exclusively with solid 925 sterling silver, guaranteed nickel-free and hypoallergenic for daily luxury wear."
             },
             {
-              question: "Are your stones certified?",
-              answer: "Yes, our stones are selected for their cut, fire, and brilliance, with GRA certification for select pieces."
+              question: "Are Montaurel moissanite stones certified?",
+              answer: "Yes, select pieces include official GRA laboratory report certificates verifying D color, VVS1 clarity, and precision cut specs."
             },
             {
-              question: "What is your refund policy?",
-              answer: "We back every piece with a 30-day refund policy."
+              question: "How does moissanite compare to diamonds?",
+              answer: "Moissanite has a higher refractive index (2.65) and fire dispersion than diamond, offering superior sparkle and 9.25 Mohs hardness for exceptional durability."
             },
             {
-              question: "How does moissanite compare to diamond?",
-              answer: "Moissanite delivers exceptionally higher fire, brilliance, and refractive index than diamond while offering superior durability for daily wear in 925 sterling silver settings."
+              question: "What is your refund and return policy?",
+              answer: "We back every order with a 30-day money-back guarantee and free return shipping."
             },
             {
-              question: "How long does shipping take?",
-              answer: "Every order is packaged securely with tracking included. Standard shipping delivers your jewelry within three to five business days."
+              question: "How long does global shipping take?",
+              answer: "All orders are processed within 24 hours with free tracked express delivery arriving in 3 to 5 business days worldwide."
             }
           ]}
           model={{
-            rx: -15,
-            ry: 370,
-            radius: 10,
-            scale: 0.8,
+            rx: -10,
+            ry: 320,
+            radius: 8,
+            scale: 0.85,
             sm: {
               radius: 10,
               scale: 0.95
             }
           }}
-          media="image"
+          media="model"
         />
       </div>
 
-      <div id="contact" data-webild-section="ContactAnchorDetails" data-webild-section-id="ContactAnchorDetails-1" data-section="contact">
+      <div id="contact" data-webild-section="ContactAnchorDetails" data-webild-section-id="ContactAnchorDetails-1" data-section="contact" data-particle="close">
         <ContactAnchorDetails
           title="Contact Us"
           model={{
-            ry: 380,
+            ry: 360,
             rx: -15,
             radius: 6,
-            scale: 0.77
+            scale: 0.8
           }}
-          media="image"
+          media="model"
           details={[
             {
               label: "Email",
