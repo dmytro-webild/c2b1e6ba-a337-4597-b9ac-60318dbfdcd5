@@ -33,8 +33,8 @@ const PRODUCTS: JewelryItem[] = [
     grade: "GRA Certified",
     fireRating: "2.65 Refractive Index",
     description: "Classic solitaire ring featuring precision-cut VVS1 D-color moissanite set in a heavy, polished 925 sterling silver band.",
-    imageSrc: "photo://moissanite solitaire diamond ring in solid 925 sterling silver",
-    imageAlt: "Moissanite solitaire ring in 925 sterling silver",
+    imageSrc: "https://img.b2bpic.net/free-photo/luxury-shine-diamonds-digital-art_23-2151695052.jpg",
+    imageAlt: "Luxury shine diamonds digital art",
     href: "#parts",
   },
   {
@@ -47,8 +47,8 @@ const PRODUCTS: JewelryItem[] = [
     grade: "GRA Lab Report",
     fireRating: "9.25 Mohs Hardness",
     description: "Ultra-brilliant stud earrings with secure double-notch posts and solid 925 silver 4-prong baskets engineered for daily wear.",
-    imageSrc: "photo://pair of moissanite stud earrings in 925 sterling silver",
-    imageAlt: "Moissanite stud earrings in solid sterling silver",
+    imageSrc: "https://img.b2bpic.net/free-photo/attractive-black-haired-lady-with-pale-skin-looking-up-indoor-photo-debonair-girl-with-green-leaf-hair_197531-13998.jpg",
+    imageAlt: "Attractive black-haired lady with pale skin looking up. Indoor photo of debonair girl with green leaf in hair.",
     href: "#parts",
   },
   {
@@ -61,8 +61,8 @@ const PRODUCTS: JewelryItem[] = [
     grade: "VVS1 Clarity",
     fireRating: "Maximum Light Dispersion",
     description: "An elegant solitaire pendant floating on a diamond-cut 925 sterling silver chain, capturing light with unmatched refractive fire.",
-    imageSrc: "photo://moissanite solitaire pendant necklace in sterling silver",
-    imageAlt: "Moissanite solitaire pendant necklace in 925 sterling silver",
+    imageSrc: "https://img.b2bpic.net/free-photo/jewelry-lifestyle-flat-layout-with-place-text-jewellery-background-mockup-banner-fashion-accessories_460848-12587.jpg",
+    imageAlt: "Jewelry lifestyle flat layout with place for text Jewellery background mockup banner Fashion accessories",
     href: "#editions",
   },
   {
@@ -75,8 +75,8 @@ const PRODUCTS: JewelryItem[] = [
     grade: "GRA Certified",
     fireRating: "Continuous Brilliance",
     description: "A continuous band of hand-set D-color VVS1 moissanite stones with a double safety clasp for effortless luxury elegance.",
-    imageSrc: "photo://moissanite tennis bracelet in solid 925 sterling silver",
-    imageAlt: "Moissanite tennis bracelet in solid 925 sterling silver",
+    imageSrc: "https://img.b2bpic.net/free-photo/luxury-jewellery-display_23-2151921944.jpg",
+    imageAlt: "Luxury jewellery on display",
     href: "#testimonials",
   },
 ];
