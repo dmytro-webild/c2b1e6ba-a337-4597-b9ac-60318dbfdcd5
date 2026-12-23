@@ -1,6 +1,7 @@
 import HeroWordmarkDial from "@/components/sections/hero/HeroWordmarkDial";
 import AboutBigTypeStack from "@/components/sections/about/AboutBigTypeStack";
 import ProductPartsLedger from "@/components/sections/product/ProductPartsLedger";
+import JewelryCollectionShowcase from "@/components/sections/product/JewelryCollectionShowcase";
 import MetricsMechanicalHeart from "@/components/sections/metrics/MetricsMechanicalHeart";
 import TestimonialAxisCounter from "@/components/sections/testimonial/TestimonialAxisCounter";
 import FaqTrackedRows from "@/components/sections/faq/FaqTrackedRows";
@@ -48,6 +49,10 @@ export default function HomePage() {
           media="model"
           productImageAlt="Moissanite diamond ring in 925 sterling silver"
         />
+      </div>
+
+      <div id="collection" data-webild-section="JewelryCollectionShowcase" data-webild-section-id="JewelryCollectionShowcase-1" data-section="collection" data-particle="overview">
+        <JewelryCollectionShowcase />
       </div>
 
       <div id="editions" data-webild-section="AboutBigTypeStack" data-webild-section-id="AboutBigTypeStack-1" data-section="editions" data-particle="overview">
